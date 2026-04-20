@@ -1,4 +1,4 @@
-注：历史版本下载（https://typora.io/releases/all）
+注：历史版本下载（https://typora.io/releases/all）（1.9.5版本以后得版本）
 
 1. 以管理员身份运行 CMD。
 
